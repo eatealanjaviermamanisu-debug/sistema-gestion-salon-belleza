@@ -1,0 +1,549 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Capítulo III - Marco Práctico | BeautySystem</title>
+    <link rel="stylesheet" href="../css/style.css" />
+    <link rel="stylesheet" href="../css/documentation.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+    <header class="header" id="header">
+        <div class="container">
+            <div class="header__inner">
+                <div class="logo">
+                    <img src="../assets/logo.svg" alt="BeautySystem Logo" class="logo__img" />
+                    <span class="logo__text">Beauty<span>System</span></span>
+                </div>
+                <nav class="nav" id="nav">
+                    <ul class="nav__list">
+                        <li><a href="../index.html#hero" class="nav__link">Inicio</a></li>
+                        <li><a href="../index.html#features" class="nav__link">Características</a></li>
+                        <li><a href="../index.html#modules" class="nav__link">Módulos</a></li>
+                        <li><a href="../index.html#docs" class="nav__link active">Documentación</a></li>
+                    </ul>
+                </nav>
+                <div class="header__actions">
+                    <a href="../index.html#contact" class="btn btn--primary btn--sm">Contactar</a>
+                    <button class="hamburger" id="hamburger" aria-label="Menú">
+                        <span></span><span></span><span></span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main style="padding-top: 100px; padding-bottom: 60px;">
+        <div class="container">
+            <div class="docs-page">
+                <nav class="docs-page__nav">
+                    <a href="../index.html#docs" class="docs-page__back">
+                        <i class="fas fa-arrow-left"></i> Volver a Documentación
+                    </a>
+                    <div class="docs-page__toc">
+                        <h4>Contenido</h4>
+                        <ul>
+                            <li><a href="#diagrama-flujo">3.1. Diagrama de Flujo</a></li>
+                            <li><a href="#esquema">3.2. Esquema del Sistema Propuesto</a></li>
+                            <li><a href="#requerimientos">3.3. Fase 1. Requerimientos</a></li>
+                            <li><a href="#diseno-funcional">3.4. Fase 2. Diseño Funcional</a></li>
+                        </ul>
+                    </div>
+                </nav>
+
+                <div class="docs-page__content">
+                    <h1>Capítulo III. Marco Práctico</h1>
+
+                    <!-- 3.1 Diagrama de Flujo -->
+                    <section id="diagrama-flujo">
+                        <h2>3.1. Diagrama de Flujo</h2>
+                        <div class="figure-box">
+                            <p><strong>FIGURA 4:</strong> Diagrama de flujo del problema</p>
+                            <p>El diagrama representa el flujo de control secuencial e integrado de los módulos del sistema web. Ilustra de forma directa cómo una acción en la Agenda Inteligente transfiere asíncronamente las variables al Punto de Venta (POS) para el procesamiento de pagos, cálculo de comisiones y actualización automática de stock, concluyendo con la inyección de datos de lealtad en el CRM VIP antes del cierre de caja.</p>
+                        </div>
+                    </section>
+
+                    <!-- 3.2 Esquema -->
+                    <section id="esquema">
+                        <h2>3.2. Esquema del Sistema Propuesto</h2>
+                        <div class="figure-box">
+                            <p><strong>FIGURA 5:</strong> Esquema del sistema propuesto</p>
+                            <p>El sistema se basa en una <strong>arquitectura de tres capas</strong>:</p>
+                        </div>
+                        <ul>
+                            <li><strong>Capa de Presentación (Frontend):</strong> Es la interfaz gráfica con la que interactúa el usuario (optimizada en estilo OLED/True Black). Su única función es capturar los datos del usuario (como los datos de una cita o el monto de un pago) y mostrar los resultados que devuelve el sistema. No procesa lógica ni realiza cálculos matemáticos.</li>
+                            <li><strong>Capa de Negocio (Backend/Lógica):</strong> Es el "cerebro" de la aplicación. Aquí residen los Controladores (Accesos, Agenda y Ventas). Esta capa recibe las peticiones de la interfaz, aplica las reglas del negocio (por ejemplo, verificar si una hora está libre o calcular el vuelto de un cobro) y solicita los datos necesarios a la capa inferior.</li>
+                            <li><strong>Capa de Datos (Persistencia):</strong> Es el nivel donde se almacena y administra la información de forma permanente. Está compuesta por el Gestor de Conexión y el motor de base de datos relacional (MySQL). Recibe las instrucciones de la capa de negocio y ejecuta operaciones de lectura o escritura.</li>
+                        </ul>
+                    </section>
+
+                    <!-- 3.3 Requerimientos -->
+                    <section id="requerimientos">
+                        <h2>3.3. Fase 1. Requerimientos</h2>
+                        <p>Esta fase es crucial para el proyecto del sistema para un salón de belleza ya que muestra las necesidades exactas del cliente. Esta parte de la etapa garantiza una visión muy clara de los objetivos.</p>
+                        <div class="figure-box">
+                            <p><strong>FIGURA 5:</strong> Metodología V - Definición de requerimientos</p>
+                        </div>
+
+                        <h3>3.3.1. Análisis de Necesidades del Sistema</h3>
+                        <p>El salón maneja las reservas en un cuaderno físico o mediante chats de WhatsApp dispersos. Esto provoca duplicidad de citas (dos clientes asignados al mismo estilista a la misma hora), tiempos muertos donde el personal no produce, y dificultad para que los empleados conozcan su itinerario diario de forma clara.</p>
+
+                        <h3>3.3.2. Requerimientos Funcionales (RF)</h3>
+                        <p>Los requerimientos funcionales describen las interacciones que el sistema debe realizar:</p>
+
+                        <div class="rf-grid">
+                            <div class="rf-item">
+                                <span class="rf-id">RF-01</span>
+                                <h4>Autenticación Lógica</h4>
+                                <p>El sistema debe validar el ingreso de usuarios mediante un formulario de inicio de sesión que solicite un correo electrónico institucional y una contraseña de acceso.</p>
+                            </div>
+                            <div class="rf-item">
+                                <span class="rf-id">RF-02</span>
+                                <h4>Control de Acceso Basado en Roles (RBAC)</h4>
+                                <p>El sistema debe restringir o habilitar los menús, vistas y operaciones (lectura, escritura, edición, eliminación) en la interfaz web dependiendo exclusivamente del rol asignado al usuario activo.</p>
+                            </div>
+                            <div class="rf-item">
+                                <span class="rf-id">RF-03</span>
+                                <h4>Cierre Forzado por Inactividad</h4>
+                                <p>El sistema debe destruir la sesión del navegador de manera automática si no se detecta interactividad (movimiento del mouse o pulsaciones de teclado) en un lapso continuo de 20 minutos.</p>
+                            </div>
+                            <div class="rf-item">
+                                <span class="rf-id">RF-04</span>
+                                <h4>Bitácora de Eventos - Log de Auditoría</h4>
+                                <p>El sistema debe registrar en una tabla persistente de la base de datos la fecha, hora, dirección IP y el ID del usuario que ejecute transacciones críticas (como la anulación de un ticket de venta o la eliminación de una reserva).</p>
+                            </div>
+                            <div class="rf-item">
+                                <span class="rf-id">RF-05</span>
+                                <h4>Registro de Citas</h4>
+                                <p>El sistema debe permitir la creación de nuevas reservas capturando los siguientes datos obligatorios: cliente, servicio o tratamiento solicitado, estilista asignado, fecha del servicio y hora de inicio.</p>
+                            </div>
+                            <div class="rf-item">
+                                <span class="rf-id">RF-06</span>
+                                <h4>Validación Antimultireserva / Colisiones</h4>
+                                <p>El backend del sistema debe comprobar la disponibilidad temporal antes de guardar la cita. Si el estilista seleccionado o el bloque horario ya están reservados por otro usuario, el software debe denegar la inserción y lanzar una alerta visual de conflicto.</p>
+                            </div>
+                            <div class="rf-item">
+                                <span class="rf-id">RF-07</span>
+                                <h4>Panel de Visualización Interactiva</h4>
+                                <p>El sistema debe renderizar un calendario dinámico en tiempo real que organice visualmente los servicios por día, semana o mes, aplicando una codificación por colores según el estado actual de la cita (Pendiente, En Proceso, Finalizada o Cancelada).</p>
+                            </div>
+                            <div class="rf-item">
+                                <span class="rf-id">RF-08</span>
+                                <h4>Transición Automatizada de Estado</h4>
+                                <p>El sistema debe permitir cambiar el estado de la cita mediante un clic. Al marcar una cita como "Finalizada", el software debe migrar de forma asíncrona todos los datos correspondientes directamente hacia la pantalla de cobro del Punto de Venta (POS).</p>
+                            </div>
+                            <div class="rf-item">
+                                <span class="rf-id">RF-09</span>
+                                <h4>Procesamiento de Órdenes de Cobro</h4>
+                                <p>El sistema debe calcular en tiempo real el subtotal, el porcentaje impositivo correspondiente y el monto neto total a pagar a partir de los servicios y productos cargados al carrito de transacciones.</p>
+                            </div>
+                            <div class="rf-item">
+                                <span class="rf-id">RF-10</span>
+                                <h4>Cálculo Automatizado de Comisiones</h4>
+                                <p>Al consolidar un cobro, el software debe ejecutar de forma interna un algoritmo que compute la comisión económica exacta del estilista que ejecutó el servicio, basándose en la tasa porcentual previamente configurada en su perfil laboral.</p>
+                            </div>
+                            <div class="rf-item">
+                                <span class="rf-id">RF-11</span>
+                                <h4>Control Dinámico de Inventario Técnico</h4>
+                                <p>El sistema debe restar automáticamente del inventario general las unidades de insumos o productos comerciales asociados a la venta una vez que el estado de la transacción pase a "Pagado".</p>
+                            </div>
+                            <div class="rf-item">
+                                <span class="rf-id">RF-12</span>
+                                <h4>Apertura, Arqueo y Cierre de Caja</h4>
+                                <p>El sistema debe obligar al usuario de recepción a registrar un fondo de efectivo base para iniciar operaciones matutinas y debe emitir un reporte automatizado al final del día contrastando los ingresos teóricos (registrados en el sistema) frente al dinero físico reportado en el arqueo.</p>
+                            </div>
+                            <div class="rf-item">
+                                <span class="rf-id">RF-13</span>
+                                <h4>Flexibilidad de Métodos de Pago</h4>
+                                <p>El sistema debe permitir registrar transacciones bajo modalidades de pago divididas o únicas, aceptando Efectivo, Tarjeta de Crédito/Débito y Transferencia Bancaria Directa.</p>
+                            </div>
+                            <div class="rf-item">
+                                <span class="rf-id">RF-14</span>
+                                <h4>Fidelización por Acumulación de Puntos</h4>
+                                <p>El sistema debe aplicar una regla algorítmica matemática al cierre de cada venta en el POS, asignando al perfil del cliente una cantidad de puntos VIP proporcional al monto total de dinero facturado.</p>
+                            </div>
+                            <div class="rf-item">
+                                <span class="rf-id">RF-15</span>
+                                <h4>Historial Médico-Estético y Preferencias</h4>
+                                <p>El sistema debe centralizar una ficha técnica por cada cliente registrado en el CRM, almacenando el histórico cronológico de servicios recibidos, productos cosméticos utilizados en su cabello/piel y notas específicas del estilista.</p>
+                            </div>
+                            <div class="rf-item">
+                                <span class="rf-id">RF-16</span>
+                                <h4>Redención y Canje de Puntos</h4>
+                                <p>El sistema debe permitir que los puntos acumulados por un cliente VIP sean utilizados en el POS como un método de pago alternativo, descontando el valor equivalente en dinero del total de la nota de venta actual siempre y cuando cumpla con los mínimos parametrizados por el administrador.</p>
+                            </div>
+                        </div>
+
+                        <h3>3.3.3. Requerimientos No Funcionales (RNF)</h3>
+                        <p>Estos requerimientos definen los atributos de calidad y restricciones del sistema:</p>
+                        <ul>
+                            <li><strong>RNF-01 (Sobre la Seguridad):</strong> El sistema no debe guardar las contraseñas de los usuarios a la vista ni en texto normal en la base de datos para evitar robos de información. Tampoco debe permitir que cualquier persona entre a las pantallas de finanzas o caja si no tiene el permiso de administrador.</li>
+                            <li><strong>RNF-02 (Sobre la Velocidad):</strong> El sistema no debe tardar más de 2 segundos en cargar el calendario de las citas o en procesar el cobro de una nota de venta en el Punto de Venta (POS), ya que esto causaría retrasos y filas con los clientes en la recepción.</li>
+                            <li><strong>RNF-03 (Sobre la Pantalla):</strong> La interfaz de la plataforma no debe desconfigurarse, amontonarse o volverse ilegible cuando se abra desde un teléfono celular, una tableta o una computadora, asegurando que se adapte bien a cualquier pantalla.</li>
+                            <li><strong>RNF-04 (Sobre las Fallas):</strong> El sistema no debe quedarse sin servicio o caerse durante las horas de trabajo del salón de belleza. Además, no debe tomarle más de 15 minutos al administrador recuperar toda la información guardada si ocurre un corte de luz o una falla en el equipo.</li>
+                            <li><strong>RNF-05 (Sobre la Información):</strong> El software no debe borrar por completo los datos históricos de las ventas, los puntos de los clientes ni las comisiones de los estilistas aunque un empleado o un cliente sean dados de baja, para evitar que se alteren las cuentas finales del negocio.</li>
+                        </ul>
+
+                        <h3>3.3.4. Requerimientos de Hardware</h3>
+                        <div class="table-responsive">
+                            <table class="docs-table">
+                                <thead>
+                                    <tr>
+                                        <th>Componente</th>
+                                        <th>Función Específica</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>Procesador</td>
+                                        <td>Se encarga de procesar los datos de la agenda y realizar los cálculos matemáticos de las comisiones del POS de forma rápida.</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Memoria RAM</td>
+                                        <td>Permite tener abiertas las pestañas del sistema, el calendario y el registro de clientes al mismo tiempo sin que la computadora se congele.</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Almacenamiento</td>
+                                        <td>Guarda el navegador web instalado y los archivos temporales que el sistema necesita para cargar las pantallas.</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Conectividad (Internet)</td>
+                                        <td>Mantiene al sistema conectado todo el día para enviar la información de las ventas y las citas al servidor en tiempo real.</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Periféricos</td>
+                                        <td>El monitor sirve para ver la interfaz gráfica, mientras que el teclado y el mouse permiten registrar los datos de los clientes VIP y cobrar.</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+
+                        <h3>3.3.5. Requerimientos de Software</h3>
+                        <div class="table-responsive">
+                            <table class="docs-table">
+                                <thead>
+                                    <tr>
+                                        <th>Recurso de Software</th>
+                                        <th>Versión / Tipo</th>
+                                        <th>Función Específica</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>Sistema Operativo</td>
+                                        <td>Windows 10/11, Linux o macOS</td>
+                                        <td>Sirve como el entorno base de la computadora para poder abrir el navegador y conectar el sistema del salón de belleza.</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Navegador Web</td>
+                                        <td>Google Chrome (Versión reciente)</td>
+                                        <td>Es el programa donde la recepcionista o administrador abre el enlace de la plataforma para usar la Agenda, el POS y el CRM.</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Servidor Web</td>
+                                        <td>Apache (Versión 2.4 o superior)</td>
+                                        <td>Se encarga de recibir las órdenes que se envían desde la pantalla de la computadora y responder con los datos que pide el usuario.</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Intérprete de Lenguaje</td>
+                                        <td>PHP (Versión 8.x)</td>
+                                        <td>Es el motor que lee el código del sistema para procesar las reglas del negocio, como calcular las comisiones o los puntos VIP.</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Base de Datos</td>
+                                        <td>MySQL o PostgreSQL</td>
+                                        <td>Es el almacén seguro donde se guardan las tablas ordenadas con los nombres de los clientes, las citas y los registros del dinero.</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+
+                        <h3>3.3.6. Restricciones y Seguridad</h3>
+                        <ul>
+                            <li><strong>Bloqueo de horarios duplicados:</strong> El sistema no permite agendar a dos clientes con el mismo estilista a la misma hora, evitando que se crucen los servicios.</li>
+                            <li><strong>Cierre de caja exacto:</strong> El módulo POS no deja cerrar el día si el dinero en efectivo que pone la recepcionista no cuadra con lo que el sistema registró en las ventas.</li>
+                            <li><strong>Ocultar contraseñas:</strong> Las claves de los empleados no se guardan como texto normal, sino que se transforman en códigos ocultos en la base de datos para que nadie pueda robarlas.</li>
+                            <li><strong>Conexión protegida por internet:</strong> Toda la información viaja de forma cifrada por la red, lo que evita que personas externas puedan espiar las ventas o alterar las citas.</li>
+                        </ul>
+                    </section>
+
+                    <!-- 3.4 Diseño Funcional -->
+                    <section id="diseno-funcional">
+                        <h2>3.4. Fase 2. Diseño Funcional del Sistema</h2>
+                        <p>En esta etapa de la Metodología en V el diseño funcional describe cómo trabaja la plataforma desde los ojos del usuario. Explica de forma directa los pasos y funciones que realiza el software cuando la recepción o el administrador interactúan con las pantallas principales.</p>
+                        <div class="figure-box">
+                            <p><strong>FIGURA 6:</strong> Metodología V – Diseño funcional del sistema</p>
+                        </div>
+
+                        <h3>3.4.1. Historias de Usuario</h3>
+                        <div class="table-responsive">
+                            <table class="docs-table">
+                                <thead>
+                                    <tr>
+                                        <th>#</th>
+                                        <th>Módulo</th>
+                                        <th>Descripción</th>
+                                        <th>Prioridad</th>
+                                        <th>Riesgo</th>
+                                        <th>Esfuerzo</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>H1</td>
+                                        <td>Agenda</td>
+                                        <td>Registro y control de citas en el calendario</td>
+                                        <td>Alta</td>
+                                        <td>Medio</td>
+                                        <td>Alto</td>
+                                    </tr>
+                                    <tr>
+                                        <td>H2</td>
+                                        <td>POS</td>
+                                        <td>Cobro de servicios y notas de venta</td>
+                                        <td>Alta</td>
+                                        <td>Alto</td>
+                                        <td>Alto</td>
+                                    </tr>
+                                    <tr>
+                                        <td>H3</td>
+                                        <td>Financiero</td>
+                                        <td>Cálculo automático de comisiones de estilistas</td>
+                                        <td>Alta</td>
+                                        <td>Medio</td>
+                                        <td>Medio</td>
+                                    </tr>
+                                    <tr>
+                                        <td>H4</td>
+                                        <td>Logística</td>
+                                        <td>Descuento automático de productos del inventario</td>
+                                        <td>Media</td>
+                                        <td>Medio</td>
+                                        <td>Medio</td>
+                                    </tr>
+                                    <tr>
+                                        <td>H5</td>
+                                        <td>CRM VIP</td>
+                                        <td>Acumulación y canje de puntos de clientes</td>
+                                        <td>Media</td>
+                                        <td>Bajo</td>
+                                        <td>Bajo</td>
+                                    </tr>
+                                    <tr>
+                                        <td>H6</td>
+                                        <td>Financiero</td>
+                                        <td>Control de apertura y cierre de caja diario</td>
+                                        <td>Alta</td>
+                                        <td>Bajo</td>
+                                        <td>Bajo</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+
+                        <h4>Historias de Usuario Detalladas</h4>
+
+                        <div class="user-story">
+                            <div class="user-story__header">
+                                <span class="user-story__id">H1</span>
+                                <h5>Registro de Citas</h5>
+                            </div>
+                            <p><strong>Usuario:</strong> Recepcionistas / Administrador</p>
+                            <p><strong>Prioridad:</strong> Alta</p>
+                            <p><strong>Puntos Estimados:</strong> 8</p>
+                            <p><strong>Descripción:</strong> Como Recepcionista, quiero un sistema para registrar y controlar las citas en el calendario visual con el fin de evitar cruces de horarios entre los estilistas.</p>
+                        </div>
+
+                        <div class="user-story">
+                            <div class="user-story__header">
+                                <span class="user-story__id">H2</span>
+                                <h5>Cobro en Punto de Venta (POS)</h5>
+                            </div>
+                            <p><strong>Usuario:</strong> Recepcionistas / Administrador</p>
+                            <p><strong>Prioridad:</strong> Alta</p>
+                            <p><strong>Puntos Estimados:</strong> 8</p>
+                            <p><strong>Descripción:</strong> Como Recepcionista, quiero un sistema para cobrar los servicios y emitir notas de venta rápidas seleccionando diferentes métodos de pago.</p>
+                        </div>
+
+                        <div class="user-story">
+                            <div class="user-story__header">
+                                <span class="user-story__id">H3</span>
+                                <h5>Cálculo de Comisiones</h5>
+                            </div>
+                            <p><strong>Usuario:</strong> Administrador</p>
+                            <p><strong>Prioridad:</strong> Alta</p>
+                            <p><strong>Puntos Estimados:</strong> 5</p>
+                            <p><strong>Descripción:</strong> Como Administrador, quiero un sistema para el cálculo automático de comisiones de estilistas de acuerdo con los servicios que completaron en el día.</p>
+                        </div>
+
+                        <div class="user-story">
+                            <div class="user-story__header">
+                                <span class="user-story__id">H4</span>
+                                <h5>Control de Inventario</h5>
+                            </div>
+                            <p><strong>Usuario:</strong> Administrador / Recepcionistas</p>
+                            <p><strong>Prioridad:</strong> Media</p>
+                            <p><strong>Puntos Estimados:</strong> 5</p>
+                            <p><strong>Descripción:</strong> Como Administrador, quiero un sistema para el descuento automático de productos del inventario cada vez que se registre un consumo en el POS.</p>
+                        </div>
+
+                        <div class="user-story">
+                            <div class="user-story__header">
+                                <span class="user-story__id">H5</span>
+                                <h5>Fidelización CRM (Puntos)</h5>
+                            </div>
+                            <p><strong>Usuario:</strong> Recepcionistas / Clientes VIP</p>
+                            <p><strong>Prioridad:</strong> Media</p>
+                            <p><strong>Puntos Estimados:</strong> 3</p>
+                            <p><strong>Descripción:</strong> Como Recepcionista, quiero un sistema para gestionar la acumulación y canje de puntos de clientes con el fin de aplicar descuentos y beneficios VIP.</p>
+                        </div>
+
+                        <div class="user-story">
+                            <div class="user-story__header">
+                                <span class="user-story__id">H6</span>
+                                <h5>Cierre de Caja Diario</h5>
+                            </div>
+                            <p><strong>Usuario:</strong> Administrador</p>
+                            <p><strong>Prioridad:</strong> Alta</p>
+                            <p><strong>Puntos Estimados:</strong> 5</p>
+                            <p><strong>Descripción:</strong> Como Administrador, quiero un sistema para controlar la apertura y cierre de caja diario con reportes automatizados.</p>
+                        </div>
+
+                        <h3>3.4.2. Diagramas de Caso de Uso</h3>
+                        <p>El diagrama de casos de uso permite modelar las funciones del sistema a partir de las interacciones que tienen los diferentes roles de usuario con los módulos de la plataforma web.</p>
+
+                        <div class="figure-box">
+                            <p><strong>FIGURA 7:</strong> Diagrama de Caso de Uso - Inicialización del sistema</p>
+                        </div>
+
+                        <div class="use-case">
+                            <h5>Caso de Uso – Ingresar al Sistema</h5>
+                            <ul>
+                                <li><strong>Identificador:</strong> Ingresar al Sistema</li>
+                                <li><strong>Actores:</strong> Usuario (Principal)</li>
+                                <li><strong>Descripción:</strong> Describe el proceso mediante el cual el empleado introduce sus credenciales para acceder a las pantallas del salón de belleza.</li>
+                                <li><strong>Precondiciones:</strong> El usuario debe estar registrado previamente en la base de datos del sistema.</li>
+                                <li><strong>Flujo Principal:</strong>
+                                    <ol>
+                                        <li>El Usuario escribe su correo electrónico y su contraseña.</li>
+                                        <li>El sistema solicita la validación de los datos ingresados.</li>
+                                        <li>El sistema ejecuta el proceso de comprobar los accesos y permite la entrada.</li>
+                                    </ol>
+                                </li>
+                                <li><strong>Postcondiciones:</strong> El Administrador debe haber ingresado al sistema correctamente y la caja del día anterior debe estar cerrada.</li>
+                            </ul>
+                        </div>
+
+                        <div class="figure-box">
+                            <p><strong>FIGURA 8:</strong> Diagrama de Caso de Uso - Operación diaria</p>
+                        </div>
+
+                        <div class="use-case">
+                            <h5>Caso de Uso – Operación diaria (Registrar nueva cita)</h5>
+                            <ul>
+                                <li><strong>Identificador:</strong> Registrar nueva cita</li>
+                                <li><strong>Actores:</strong> Usuario (Principal) y Cliente</li>
+                                <li><strong>Descripción:</strong> Describe el proceso mediante el cual el empleado agenda un espacio de tiempo para un servicio solicitado por el cliente.</li>
+                                <li><strong>Precondiciones:</strong> El Usuario debe haber iniciado sesión y estar en la pantalla del calendario de la agenda.</li>
+                                <li><strong>Flujo Principal:</strong>
+                                    <ol>
+                                        <li>El Usuario selecciona el horario y la fecha disponibles solicitados por el Cliente.</li>
+                                        <li>El sistema solicita el nombre del cliente y el servicio a realizar.</li>
+                                        <li>El sistema ejecuta el proceso de guardar la cita y la muestra visualmente en la agenda.</li>
+                                    </ol>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <div class="figure-box">
+                            <p><strong>FIGURA 9:</strong> Diagrama de Caso de Uso - Funcionamiento del sistema</p>
+                        </div>
+
+                        <div class="use-case">
+                            <h5>Caso de Uso – Funcionamiento del Sistema (Consultar citas atendidas)</h5>
+                            <ul>
+                                <li><strong>Identificador:</strong> Consultar citas atendidas</li>
+                                <li><strong>Actores:</strong> Usuario (Principal)</li>
+                                <li><strong>Descripción:</strong> Describe el proceso mediante el cual el empleado revisa la lista de todas las citas agendadas que pasaron a estado completado durante el día.</li>
+                                <li><strong>Precondiciones:</strong> El Usuario debe haber completado la jornada laboral y estar autenticado en la plataforma.</li>
+                                <li><strong>Flujo Principal:</strong>
+                                    <ol>
+                                        <li>El Usuario ingresa a la sección de reportes diarios de la agenda.</li>
+                                        <li>El sistema solicita el rango de fecha (por defecto el día actual).</li>
+                                        <li>El sistema ejecuta el proceso de buscar en la base de datos y despliega el listado de citas atendidas.</li>
+                                    </ol>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <h3>3.4.3. Diagrama de Secuencia</h3>
+                        <div class="figure-box">
+                            <p><strong>FIGURA 10:</strong> Diagrama de Secuencia del Sistema</p>
+                        </div>
+
+                        <h3>3.4.4. Diagrama de Actividad</h3>
+                        <div class="figure-box">
+                            <p><strong>FIGURA 11:</strong> CU-03: Registrar Nueva Cita (Agenda)</p>
+                            <p><strong>CU-05:</strong> Consultar Citas Atendidas</p>
+                            <p><strong>CU-06:</strong> Ver Resumen de Ventas</p>
+                            <p><strong>CU-07:</strong> Realizar Arqueo de Caja</p>
+                            <p><strong>CU-08:</strong> Bloquear Caja de Jornada</p>
+                        </div>
+
+                        <h3>3.4.5. Diagrama de Despliegue</h3>
+                        <div class="figure-box">
+                            <p><strong>FIGURA:</strong> Diagrama de Despliegue</p>
+                            <p>HTTP / HTTPS (Protocolo Web) - Conexión SQL / Puerto 3306</p>
+                        </div>
+
+                        <h3>3.4.6. Diagrama de Componentes</h3>
+                        <div class="figure-box">
+                            <p><strong>FIGURA:</strong> Diagrama de Componentes del Sistema</p>
+                        </div>
+                    </section>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__inner">
+                <div class="footer__brand">
+                    <div class="logo">
+                        <img src="../assets/logo.svg" alt="BeautySystem Logo" class="logo__img" />
+                        <span class="logo__text">Beauty<span>System</span></span>
+                    </div>
+                    <p class="footer__description">Sistema Web de Gestión Operativa, Agenda Inteligente, POS y Clientes VIP para salones de belleza.</p>
+                </div>
+                <div class="footer__links">
+                    <h4>Enlaces</h4>
+                    <ul>
+                        <li><a href="../index.html#hero">Inicio</a></li>
+                        <li><a href="../index.html#features">Características</a></li>
+                        <li><a href="../index.html#modules">Módulos</a></li>
+                        <li><a href="../index.html#docs">Documentación</a></li>
+                    </ul>
+                </div>
+                <div class="footer__links">
+                    <h4>Capítulos</h4>
+                    <ul>
+                        <li><a href="capitulo1.html">Capítulo I</a></li>
+                        <li><a href="capitulo2.html">Capítulo II</a></li>
+                        <li><a href="capitulo3.html">Capítulo III</a></li>
+                        <li><a href="anexos.html">Anexos</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer__bottom">
+                <p>&copy; 2026 BeautySystem - Proyecto de Grado. Todos los derechos reservados.</p>
+                <p>El Alto - Bolivia</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+</body>
+</html>

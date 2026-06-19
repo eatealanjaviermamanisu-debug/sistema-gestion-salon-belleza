@@ -1,0 +1,672 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BeautySystem - Gestión Operativa para Salones de Belleza</title>
+    
+    <!-- SEO Meta -->
+    <meta name="description" content="Sistema web de gestión operativa, agenda inteligente, POS y clientes VIP para salones de belleza." />
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/documentation.css" />
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet" />
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+    <!-- =========================== -->
+    <!-- HEADER / NAVEGACIÓN         -->
+    <!-- =========================== -->
+    <header class="header" id="header">
+        <div class="container">
+            <div class="header__inner">
+                <div class="logo">
+                    <img src="assets/logo.svg" alt="BeautySystem Logo" class="logo__img" />
+                    <span class="logo__text">Beauty<span>System</span></span>
+                </div>
+                
+                <nav class="nav" id="nav">
+                    <ul class="nav__list">
+                        <li><a href="#hero" class="nav__link active">Inicio</a></li>
+                        <li><a href="#features" class="nav__link">Características</a></li>
+                        <li><a href="#modules" class="nav__link">Módulos</a></li>
+                        <li><a href="#benefits" class="nav__link">Beneficios</a></li>
+                        <li><a href="#tech" class="nav__link">Tecnologías</a></li>
+                        <li><a href="#docs" class="nav__link">Documentación</a></li>
+                    </ul>
+                </nav>
+                
+                <div class="header__actions">
+                    <a href="#contact" class="btn btn--primary btn--sm">Contactar</a>
+                    <button class="hamburger" id="hamburger" aria-label="Menú">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- =========================== -->
+    <!-- SECCIÓN HERO                -->
+    <!-- =========================== -->
+    <section class="hero" id="hero">
+        <div class="container">
+            <div class="hero__grid">
+                <div class="hero__content">
+                    <span class="hero__badge">🚀 Proyecto de Grado 2026</span>
+                    <h1 class="hero__title">
+                        Sistema Web de Gestión Operativa
+                        <span>Agenda Inteligente · POS · Clientes VIP</span>
+                    </h1>
+                    <p class="hero__description">
+                        Optimiza la administración de tu salón de belleza con una plataforma 
+                        integral que automatiza citas, ventas y fidelización de clientes. 
+                        Diseñado específicamente para emprendimientos de belleza integral.
+                    </p>
+                    <div class="hero__buttons">
+                        <a href="#features" class="btn btn--primary btn--lg">
+                            <i class="fas fa-rocket"></i> Explorar
+                        </a>
+                        <a href="#docs" class="btn btn--outline btn--lg">
+                            <i class="fas fa-file-alt"></i> Documentación
+                        </a>
+                    </div>
+                    <div class="hero__stats">
+                        <div class="stat">
+                            <span class="stat__number">+40%</span>
+                            <span class="stat__label">Eficiencia Operativa</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat__number">0</span>
+                            <span class="stat__label">Duplicidad de citas</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat__number">35%</span>
+                            <span class="stat__label">Retención de clientes</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero__visual">
+                    <div class="hero__mockup">
+                        <img src="assets/hero-bg.jpg" alt="Dashboard del sistema" loading="lazy" />
+                        <div class="mockup__floating mockup__floating--1">
+                            <i class="fas fa-calendar-check"></i>
+                            <span>Agenda Inteligente</span>
+                        </div>
+                        <div class="mockup__floating mockup__floating--2">
+                            <i class="fas fa-cash-register"></i>
+                            <span>POS en tiempo real</span>
+                        </div>
+                        <div class="mockup__floating mockup__floating--3">
+                            <i class="fas fa-crown"></i>
+                            <span>Clientes VIP</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =========================== -->
+    <!-- SECCIÓN CARACTERÍSTICAS     -->
+    <!-- =========================== -->
+    <section class="features" id="features">
+        <div class="container">
+            <div class="section__header">
+                <span class="section__badge">Características</span>
+                <h2 class="section__title">¿Por qué elegir BeautySystem?</h2>
+                <p class="section__description">
+                    Una plataforma integral diseñada para automatizar y optimizar cada aspecto 
+                    de la gestión de tu salón de belleza.
+                </p>
+            </div>
+            
+            <div class="features__grid">
+                <div class="feature-card">
+                    <div class="feature-card__icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <h3 class="feature-card__title">Agenda Inteligente</h3>
+                    <p class="feature-card__description">
+                        Validación asíncrona en tiempo real para evitar duplicidades de horarios 
+                        y optimizar la productividad de los estilistas.
+                    </p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-card__icon">
+                        <i class="fas fa-cash-register"></i>
+                    </div>
+                    <h3 class="feature-card__title">Punto de Venta (POS)</h3>
+                    <p class="feature-card__description">
+                        Registro de ventas, cálculo automático de comisiones, control de 
+                        inventario y múltiples métodos de pago en una sola interfaz.
+                    </p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-card__icon">
+                        <i class="fas fa-users-cog"></i>
+                    </div>
+                    <h3 class="feature-card__title">CRM & Clientes VIP</h3>
+                    <p class="feature-card__description">
+                        Sistema de fidelización con acumulación de puntos, historial de 
+                        servicios y beneficios personalizados para clientes frecuentes.
+                    </p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-card__icon">
+                        <i class="fas fa-chart-pie"></i>
+                    </div>
+                    <h3 class="feature-card__title">Reportes Financieros</h3>
+                    <p class="feature-card__description">
+                        Generación automatizada de informes de ventas, comisiones, arqueo de 
+                        caja y rendimiento del negocio.
+                    </p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-card__icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3 class="feature-card__title">Seguridad y Auditoría</h3>
+                    <p class="feature-card__description">
+                        Control de acceso por roles, bitácora de eventos, cifrado de datos y 
+                        sesión automática por inactividad.
+                    </p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-card__icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h3 class="feature-card__title">Diseño Responsivo</h3>
+                    <p class="feature-card__description">
+                        Interfaz adaptable a cualquier dispositivo: computadora, tablet o 
+                        teléfono móvil con tecnología OLED.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =========================== -->
+    <!-- SECCIÓN MÓDULOS             -->
+    <!-- =========================== -->
+    <section class="modules" id="modules">
+        <div class="container">
+            <div class="section__header">
+                <span class="section__badge">Módulos</span>
+                <h2 class="section__title">Arquitectura del Sistema</h2>
+                <p class="section__description">
+                    Conoce los tres niveles que componen nuestra plataforma y cómo se 
+                    integran para ofrecer una solución completa.
+                </p>
+            </div>
+            
+            <div class="modules__cards">
+                <div class="module-card module-card--frontend">
+                    <div class="module-card__header">
+                        <i class="fas fa-laptop-code"></i>
+                        <h3>Capa de Presentación</h3>
+                        <span class="module-card__tag">Frontend</span>
+                    </div>
+                    <ul class="module-card__list">
+                        <li><i class="fas fa-check"></i> HTML5 / CSS3 / JavaScript</li>
+                        <li><i class="fas fa-check"></i> Diseño responsivo con Bootstrap 5</li>
+                        <li><i class="fas fa-check"></i> Interfaz optimizada OLED</li>
+                        <li><i class="fas fa-check"></i> Manipulación dinámica del DOM</li>
+                    </ul>
+                </div>
+                
+                <div class="module-card module-card--backend">
+                    <div class="module-card__header">
+                        <i class="fas fa-server"></i>
+                        <h3>Capa de Negocio</h3>
+                        <span class="module-card__tag">Backend</span>
+                    </div>
+                    <ul class="module-card__list">
+                        <li><i class="fas fa-check"></i> PHP 8.x</li>
+                        <li><i class="fas fa-check"></i> Validación de reglas de negocio</li>
+                        <li><i class="fas fa-check"></i> Cálculo de comisiones y puntos VIP</li>
+                        <li><i class="fas fa-check"></i> Control de acceso por roles (RBAC)</li>
+                    </ul>
+                </div>
+                
+                <div class="module-card module-card--data">
+                    <div class="module-card__header">
+                        <i class="fas fa-database"></i>
+                        <h3>Capa de Datos</h3>
+                        <span class="module-card__tag">Persistencia</span>
+                    </div>
+                    <ul class="module-card__list">
+                        <li><i class="fas fa-check"></i> MySQL / PostgreSQL</li>
+                        <li><i class="fas fa-check"></i> Esquema normalizado</li>
+                        <li><i class="fas fa-check"></i> Consultas optimizadas</li>
+                        <li><i class="fas fa-check"></i> Respaldo automático</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =========================== -->
+    <!-- SECCIÓN BENEFICIOS          -->
+    <!-- =========================== -->
+    <section class="benefits" id="benefits">
+        <div class="container">
+            <div class="section__header">
+                <span class="section__badge">Beneficios</span>
+                <h2 class="section__title">Transforma tu negocio</h2>
+                <p class="section__description">
+                    La digitalización de tu salón de belleza comienza aquí.
+                </p>
+            </div>
+            
+            <div class="benefits__grid">
+                <div class="benefit-item">
+                    <div class="benefit-item__icon">
+                        <i class="fas fa-check-circle"></i>
+                    </div>
+                    <div class="benefit-item__content">
+                        <h4>Elimina la duplicidad de citas</h4>
+                        <p>Validación en tiempo real que evita conflictos de horarios.</p>
+                    </div>
+                </div>
+                
+                <div class="benefit-item">
+                    <div class="benefit-item__icon">
+                        <i class="fas fa-check-circle"></i>
+                    </div>
+                    <div class="benefit-item__content">
+                        <h4>Control financiero preciso</h4>
+                        <p>Reportes automáticos de ventas, comisiones y arqueo de caja.</p>
+                    </div>
+                </div>
+                
+                <div class="benefit-item">
+                    <div class="benefit-item__icon">
+                        <i class="fas fa-check-circle"></i>
+                    </div>
+                    <div class="benefit-item__content">
+                        <h4>Fidelización inteligente</h4>
+                        <p>Sistema de puntos y beneficios para clientes VIP.</p>
+                    </div>
+                </div>
+                
+                <div class="benefit-item">
+                    <div class="benefit-item__icon">
+                        <i class="fas fa-check-circle"></i>
+                    </div>
+                    <div class="benefit-item__content">
+                        <h4>Historial completo de clientes</h4>
+                        <p>Registro de servicios, preferencias y productos utilizados.</p>
+                    </div>
+                </div>
+                
+                <div class="benefit-item">
+                    <div class="benefit-item__icon">
+                        <i class="fas fa-check-circle"></i>
+                    </div>
+                    <div class="benefit-item__content">
+                        <h4>Automatización de procesos</h4>
+                        <p>Reduce el tiempo en tareas administrativas y manuales.</p>
+                    </div>
+                </div>
+                
+                <div class="benefit-item">
+                    <div class="benefit-item__icon">
+                        <i class="fas fa-check-circle"></i>
+                    </div>
+                    <div class="benefit-item__content">
+                        <h4>Accesibilidad total</h4>
+                        <p>Interfaz responsive para cualquier dispositivo.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =========================== -->
+    <!-- SECCIÓN TECNOLOGÍAS        -->
+    <!-- =========================== -->
+    <section class="tech" id="tech">
+        <div class="container">
+            <div class="section__header">
+                <span class="section__badge">Stack Tecnológico</span>
+                <h2 class="section__title">Tecnologías utilizadas</h2>
+                <p class="section__description">
+                    Herramientas modernas y de código abierto para garantizar 
+                    rendimiento y escalabilidad.
+                </p>
+            </div>
+            
+            <div class="tech__grid">
+                <div class="tech-item">
+                    <i class="fab fa-php"></i>
+                    <span>PHP 8.x</span>
+                </div>
+                <div class="tech-item">
+                    <i class="fab fa-js"></i>
+                    <span>JavaScript ES6+</span>
+                </div>
+                <div class="tech-item">
+                    <i class="fab fa-html5"></i>
+                    <span>HTML5</span>
+                </div>
+                <div class="tech-item">
+                    <i class="fab fa-css3-alt"></i>
+                    <span>CSS3</span>
+                </div>
+                <div class="tech-item">
+                    <i class="fab fa-bootstrap"></i>
+                    <span>Bootstrap 5</span>
+                </div>
+                <div class="tech-item">
+                    <i class="fas fa-database"></i>
+                    <span>MySQL</span>
+                </div>
+                <div class="tech-item">
+                    <i class="fas fa-code"></i>
+                    <span>AJAX / Fetch API</span>
+                </div>
+                <div class="tech-item">
+                    <i class="fas fa-shield-alt"></i>
+                    <span>ISO 27001</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =========================== -->
+    <!-- SECCIÓN REQUERIMIENTOS      -->
+    <!-- =========================== -->
+    <section class="requirements" id="requirements">
+        <div class="container">
+            <div class="section__header">
+                <span class="section__badge">Requerimientos</span>
+                <h2 class="section__title">Requerimientos Funcionales</h2>
+                <p class="section__description">
+                    Principales funcionalidades que ofrece el sistema para la gestión 
+                    operativa del salón de belleza.
+                </p>
+            </div>
+            
+            <div class="requirements__grid">
+                <div class="req-card">
+                    <span class="req-card__id">RF-01</span>
+                    <h4>Autenticación Lógica</h4>
+                    <p>Validación de ingreso mediante correo y contraseña.</p>
+                </div>
+                <div class="req-card">
+                    <span class="req-card__id">RF-02</span>
+                    <h4>Control de Acceso (RBAC)</h4>
+                    <p>Restricción de menús y operaciones según rol del usuario.</p>
+                </div>
+                <div class="req-card">
+                    <span class="req-card__id">RF-03</span>
+                    <h4>Cierre por Inactividad</h4>
+                    <p>Destrucción automática de sesión tras 20 minutos.</p>
+                </div>
+                <div class="req-card">
+                    <span class="req-card__id">RF-04</span>
+                    <h4>Bitácora de Auditoría</h4>
+                    <p>Registro de transacciones críticas con IP y usuario.</p>
+                </div>
+                <div class="req-card">
+                    <span class="req-card__id">RF-05</span>
+                    <h4>Registro de Citas</h4>
+                    <p>Captura de cliente, servicio, estilista y horario.</p>
+                </div>
+                <div class="req-card">
+                    <span class="req-card__id">RF-06</span>
+                    <h4>Validación Antimultireserva</h4>
+                    <p>Comprobación de disponibilidad antes de guardar.</p>
+                </div>
+                <div class="req-card">
+                    <span class="req-card__id">RF-07</span>
+                    <h4>Panel de Visualización</h4>
+                    <p>Calendario dinámico con codificación por colores.</p>
+                </div>
+                <div class="req-card">
+                    <span class="req-card__id">RF-08</span>
+                    <h4>Transición de Estado</h4>
+                    <p>Cambio de estado de cita a "Finalizada" y migración a POS.</p>
+                </div>
+                <div class="req-card">
+                    <span class="req-card__id">RF-09</span>
+                    <h4>Procesamiento de Cobro</h4>
+                    <p>Cálculo de subtotal, impuestos y total a pagar.</p>
+                </div>
+                <div class="req-card">
+                    <span class="req-card__id">RF-10</span>
+                    <h4>Cálculo de Comisiones</h4>
+                    <p>Algoritmo automático de comisión por estilista.</p>
+                </div>
+                <div class="req-card">
+                    <span class="req-card__id">RF-11</span>
+                    <h4>Control de Inventario</h4>
+                    <p>Descuento automático de productos al vender.</p>
+                </div>
+                <div class="req-card">
+                    <span class="req-card__id">RF-12</span>
+                    <h4>Arqueo de Caja</h4>
+                    <p>Apertura, cierre y reporte automatizado de caja.</p>
+                </div>
+                <div class="req-card">
+                    <span class="req-card__id">RF-13</span>
+                    <h4>Métodos de Pago</h4>
+                    <p>Efectivo, tarjeta y transferencia bancaria.</p>
+                </div>
+                <div class="req-card">
+                    <span class="req-card__id">RF-14</span>
+                    <h4>Acumulación de Puntos</h4>
+                    <p>Asignación de puntos VIP proporcionales al consumo.</p>
+                </div>
+                <div class="req-card">
+                    <span class="req-card__id">RF-15</span>
+                    <h4>Historial y Preferencias</h4>
+                    <p>Ficha técnica con historial de servicios y notas.</p>
+                </div>
+                <div class="req-card">
+                    <span class="req-card__id">RF-16</span>
+                    <h4>Redención de Puntos</h4>
+                    <p>Canje de puntos como método de pago alternativo.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+   <!-- SECCIÓN DOCUMENTACIÓN -->
+<section class="docs-section" id="docs">
+    <div class="container">
+        <div class="section__header">
+            <span class="section__badge">Documentación</span>
+            <h2 class="section__title">Documentación del Proyecto</h2>
+            <p class="section__description">
+                Accede a toda la documentación técnica del sistema organizada por capítulos.
+            </p>
+        </div>
+        
+        <!-- Tabs de Documentación -->
+        <div class="docs-tabs" id="docsTabs">
+            <ul class="docs-tabs__nav" role="tablist">
+                <li role="tab">
+                    <button class="docs-tabs__btn active" data-tab="capitulo1" data-url="docs/capitulo1.html">
+                        <i class="fas fa-book-open"></i> Capítulo I
+                    </button>
+                </li>
+                <li role="tab">
+                    <button class="docs-tabs__btn" data-tab="capitulo2" data-url="docs/capitulo2.html">
+                        <i class="fas fa-book-open"></i> Capítulo II
+                    </button>
+                </li>
+                <li role="tab">
+                    <button class="docs-tabs__btn" data-tab="capitulo3" data-url="docs/capitulo3.html">
+                        <i class="fas fa-book-open"></i> Capítulo III
+                    </button>
+                </li>
+                <li role="tab">
+                    <button class="docs-tabs__btn" data-tab="anexos" data-url="docs/anexos.html">
+                        <i class="fas fa-paperclip"></i> Anexos
+                    </button>
+                </li>
+            </ul>
+            
+            <div class="docs-tabs__content">
+                <!-- Contenedor para cargar contenido desde archivos externos -->
+                <div class="docs-tabs__panel active" id="capitulo1" role="tabpanel">
+                    <div id="capitulo1-content" class="docs-iframe-container">
+                        <!-- Cargado dinámicamente -->
+                        <div class="loading-docs">
+                            <i class="fas fa-spinner fa-spin"></i>
+                            <span>Cargando documentación...</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="docs-tabs__panel" id="capitulo2" role="tabpanel">
+                    <div id="capitulo2-content" class="docs-iframe-container">
+                        <div class="loading-docs">
+                            <i class="fas fa-spinner fa-spin"></i>
+                            <span>Cargando documentación...</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="docs-tabs__panel" id="capitulo3" role="tabpanel">
+                    <div id="capitulo3-content" class="docs-iframe-container">
+                        <div class="loading-docs">
+                            <i class="fas fa-spinner fa-spin"></i>
+                            <span>Cargando documentación...</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="docs-tabs__panel" id="anexos" role="tabpanel">
+                    <div id="anexos-content" class="docs-iframe-container">
+                        <div class="loading-docs">
+                            <i class="fas fa-spinner fa-spin"></i>
+                            <span>Cargando documentación...</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+    <!-- =========================== -->
+    <!-- SECCIÓN CONTACTO            -->
+    <!-- =========================== -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="contact__card">
+                <div class="contact__content">
+                    <span class="section__badge">Contacto</span>
+                    <h2 class="section__title">¿Interesado en implementar este sistema?</h2>
+                    <p class="section__description">
+                        Contáctanos para obtener más información sobre el proyecto o 
+                        solicitar una demostración personalizada.
+                    </p>
+                    <div class="contact__info">
+                        <div class="contact__item">
+                            <i class="fas fa-user"></i>
+                            <span>Alan Javier Mamani Suxo</span>
+                        </div>
+                        <div class="contact__item">
+                            <i class="fas fa-envelope"></i>
+                            <span>alan.mamani@example.com</span>
+                        </div>
+                        <div class="contact__item">
+                            <i class="fas fa-university"></i>
+                            <span>Universidad Privada "Franz Tamayo"</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact__form">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <input type="text" placeholder="Nombre completo" required />
+                        </div>
+                        <div class="form-group">
+                            <input type="email" placeholder="Correo electrónico" required />
+                        </div>
+                        <div class="form-group">
+                            <textarea placeholder="Mensaje" rows="4" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn--primary btn--lg">
+                            <i class="fas fa-paper-plane"></i> Enviar mensaje
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =========================== -->
+    <!-- FOOTER                      -->
+    <!-- =========================== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__inner">
+                <div class="footer__brand">
+                    <div class="logo">
+                        <img src="assets/logo.svg" alt="BeautySystem Logo" class="logo__img" />
+                        <span class="logo__text">Beauty<span>System</span></span>
+                    </div>
+                    <p class="footer__description">
+                        Sistema Web de Gestión Operativa, Agenda Inteligente, 
+                        POS y Clientes VIP para salones de belleza.
+                    </p>
+                    <div class="footer__social">
+                        <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                <div class="footer__links">
+                    <h4>Enlaces</h4>
+                    <ul>
+                        <li><a href="#hero">Inicio</a></li>
+                        <li><a href="#features">Características</a></li>
+                        <li><a href="#modules">Módulos</a></li>
+                        <li><a href="#docs">Documentación</a></li>
+                    </ul>
+                </div>
+                <div class="footer__links">
+                    <h4>Módulos</h4>
+                    <ul>
+                        <li><a href="#modules">Agenda Inteligente</a></li>
+                        <li><a href="#modules">Punto de Venta (POS)</a></li>
+                        <li><a href="#modules">Clientes VIP (CRM)</a></li>
+                        <li><a href="#modules">Reportes Financieros</a></li>
+                    </ul>
+                </div>
+                <div class="footer__links">
+                    <h4>Documentación</h4>
+                    <ul>
+                        <li><a href="#docs" data-tab="capitulo1">Capítulo I</a></li>
+                        <li><a href="#docs" data-tab="capitulo2">Capítulo II</a></li>
+                        <li><a href="#docs" data-tab="capitulo3">Capítulo III</a></li>
+                        <li><a href="#docs" data-tab="anexos">Anexos</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer__bottom">
+                <p>&copy; 2026 BeautySystem - Proyecto de Grado. Todos los derechos reservados.</p>
+                <p>El Alto - Bolivia</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="js/main.js"></script>
+    <script src="js/documentation.js"></script>
+</body>
+</html>
