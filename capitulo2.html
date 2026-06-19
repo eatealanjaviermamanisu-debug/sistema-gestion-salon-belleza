@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Capítulo II - Marco Teórico | BeautySystem</title>
+    <link rel="stylesheet" href="../css/style.css" />
+    <link rel="stylesheet" href="../css/documentation.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+    <header class="header" id="header">
+        <div class="container">
+            <div class="header__inner">
+                <div class="logo">
+                    <img src="../assets/logo.svg" alt="BeautySystem Logo" class="logo__img" />
+                    <span class="logo__text">Beauty<span>System</span></span>
+                </div>
+                <nav class="nav" id="nav">
+                    <ul class="nav__list">
+                        <li><a href="../index.html#hero" class="nav__link">Inicio</a></li>
+                        <li><a href="../index.html#features" class="nav__link">Características</a></li>
+                        <li><a href="../index.html#modules" class="nav__link">Módulos</a></li>
+                        <li><a href="../index.html#docs" class="nav__link active">Documentación</a></li>
+                    </ul>
+                </nav>
+                <div class="header__actions">
+                    <a href="../index.html#contact" class="btn btn--primary btn--sm">Contactar</a>
+                    <button class="hamburger" id="hamburger" aria-label="Menú">
+                        <span></span><span></span><span></span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main style="padding-top: 100px; padding-bottom: 60px;">
+        <div class="container">
+            <div class="docs-page">
+                <nav class="docs-page__nav">
+                    <a href="../index.html#docs" class="docs-page__back">
+                        <i class="fas fa-arrow-left"></i> Volver a Documentación
+                    </a>
+                    <div class="docs-page__toc">
+                        <h4>Contenido</h4>
+                        <ul>
+                            <li><a href="#introduccion">2.1. Introducción</a></li>
+                            <li><a href="#sistema-web">2.2. Sistema Web</a></li>
+                            <li><a href="#sistemas-informacion">2.3. Sistemas de Información</a></li>
+                            <li><a href="#metodologia-desarrollo">2.3.3. Metodología de Desarrollo</a></li>
+                            <li><a href="#herramientas">2.3.4. Herramientas para el Desarrollo</a></li>
+                            <li><a href="#seguridad">2.3.5. Seguridad</a></li>
+                            <li><a href="#cocomo">2.3.6. COCOMO I</a></li>
+                            <li><a href="#cocomo-ii">2.3.7. COCOMO II</a></li>
+                        </ul>
+                    </div>
+                </nav>
+
+                <div class="docs-page__content">
+                    <h1>Capítulo II. Marco Teórico</h1>
+
+                    <!-- 2.1 Introducción -->
+                    <section id="introduccion">
+                        <h2>2.1. Introducción</h2>
+                        <p>Depender de estos métodos tradicionales e improvisados termina pasando factura al negocio. En el día a día del salón, no contar con una agenda digital se traduce en una constante frustración: clientes que se cruzan a la misma hora, llamadas perdidas, cancelaciones de último momento y estilistas de brazos cruzados perdiendo un tiempo valioso. A esto se suma el dolor de cabeza financiero; al no registrar cada venta ni el uso exacto de los tintes o tratamientos en el momento, el dinero se desvanece en pequeñas fugas difíciles de rastrear, los cuadres de caja al final de la jornada nunca coinciden y el control sobre los productos en almacén se vuelve pura adivinación.</p>
+                        <p>Para dejar atrás este caos, la ingeniería de software se presenta como el puente ideal entre el trabajo manual y un negocio verdaderamente organizado. El presente proyecto nace justamente para dar una solución real a través del diseño y desarrollo de un <strong>Sistema Web de Gestión Operativa, Agenda Inteligente, Punto de Venta (POS) y Administración de Clientes VIP</strong> para salones de belleza.</p>
+                        <p>Esta propuesta se ha estructurado bajo un modelo cliente-servidor, utilizando tecnologías accesibles y de gran rendimiento como PHP para la lógica del negocio en el servidor, combinándolo con JavaScript nativo para asegurar que la pantalla responda de manera inmediata y fluida a las acciones del usuario.</p>
+                        <p>La verdadera meta de esta plataforma es simplificar la vida del salón automatizando sus tareas más pesadas. Con el motor de la agenda inteligente, el sistema se encarga de que nunca más se dupliquen los turnos, validando los horarios disponibles al instante. Por su parte, el módulo POS funciona como un guardián del dinero y los productos, permitiendo auditar cada venta e insumo en tiempo real sin complicaciones. Finalmente, el apartado de Clientes VIP cambia la forma de interactuar con los usuarios más fieles, guardando sus gustos personales y automatizando algoritmos de acumulación de puntos para clientes de alta prioridad o VIP.</p>
+                    </section>
+
+                    <!-- 2.2 Sistema Web -->
+                    <section id="sistema-web">
+                        <h2>2.2. Sistema Web</h2>
+                        
+                        <h3>2.2.1. Definición</h3>
+                        <p>Un sistema web es una aplicación de software que se ejecuta en un servidor y es accesible a través de un navegador web mediante una conexión a internet o una red local. Bajo esta perspectiva, el sistema web proyectado no se limita a almacenar registros aislados, sino que se constituye como una infraestructura digital integral orientada a la optimización operativa.</p>
+                        <p>Al fusionar componentes de software acoplados, redes de comunicación seguras y bases de datos relacionales normalizadas, la plataforma se transforma en un motor de marketing relacional y auditoría financiera. La centralización de la información no solo mitiga el error humano inherente a las bitácoras manuales, sino que proporciona al administrador herramientas métricas de analítica descriptiva para evaluar el rendimiento del personal y automatizar los ciclos de fidelización (Laudon, 2020).</p>
+
+                        <h3>2.2.2. Importancia del sistema web</h3>
+                        <p>El software dota a la administración de métricas descriptivas clave para estabilizar la demanda, retener a los usuarios frecuentes y asegurar una ventaja competitiva medible dentro del mercado local. La relevancia de este proyecto de ingeniería de software no reside únicamente en la digitalización de tareas cotidianas, sino en la creación de una infraestructura digital centralizada y accesible en la nube que sustituye la incertidumbre operativa por la precisión analítica, convirtiéndose en un motor indispensable para la transformación digital, la optimización de procesos y la salud financiera del negocio (Turban, 2018) (Duckett, 2014) (Stallings, 2018).</p>
+                    </section>
+
+                    <!-- 2.3 Sistemas de Información -->
+                    <section id="sistemas-informacion">
+                        <h2>2.3. Sistemas de Información</h2>
+                        
+                        <h3>2.3.1. Definición</h3>
+                        <p>En el ámbito de la ingeniería de software y la gestión empresarial, un sistema de información se define como un conjunto formal de componentes interrelacionados que recopilan, procesan, almacenan y distribuyen datos con el objetivo de apoyar la toma de decisiones, la coordinación, el control y la visibilidad operativa dentro de una organización.</p>
+                        <p>Un sistema de información no debe confundirse con un simple software de almacenamiento; su naturaleza implica la sinergia entre hardware, código lógico (reglas de negocio), bases de datos, redes de comunicación y los usuarios que interactúan con la plataforma. Su propósito fundamental es transformar flujos de datos crudos e inconexos (como el registro de una hora o el costo de un servicio) en información con valor estratégico, permitiendo que las organizaciones abandonen la gestión empírica y operen bajo un modelo de certeza analítica, optimización de recursos y consistencia transaccional (kendall, 2014).</p>
+
+                        <h3>2.3.2. Tipos de información</h3>
+                        <p>De acuerdo con la estructura piramidal y las necesidades operativas de las organizaciones contemporáneas, los sistemas de información se clasifican en diferentes niveles:</p>
+
+                        <h4>2.3.2.1. Sistemas de Procesamiento de Transacciones (TPS)</h4>
+                        <p>Ubicados en el nivel operativo de la empresa, son los encargados de capturar, registrar y procesar las actividades diarias, repetitivas y de alto volumen indispensables para la supervivencia del negocio (como ventas, reservas de turnos y movimientos de almacén). Su prioridad es la velocidad de respuesta, la consistencia de los datos y la prevención de fallos concurrentes (kendall, 2014).</p>
+
+                        <h4>2.3.2.2. Sistemas de Información Gerencial (MIS)</h4>
+                        <p>Diseñados para el nivel táctico o de supervisión, estos sistemas toman los datos crudos almacenados por los TPS y los consolidan en informes analíticos, resúmenes financieros y reportes de rendimiento. Su función es dotar a los administradores de herramientas métricas para evaluar la salud económica de la empresa y corregir desajustes logísticos (Laudon, 2020).</p>
+
+                        <h4>2.3.2.3. Sistemas de Soporte a la Decisión (DSS)</h4>
+                        <p>Enfocados en el nivel estratégico, combinan datos internos del negocio con modelos analíticos avanzados o variables del entorno de mercado para ayudar a los directivos a resolver problemas no estructurados y planificar la expansión o reestructuración del modelo de negocio (Pressman, 2020).</p>
+                    </section>
+
+                    <!-- 2.3.3 Metodología de Desarrollo -->
+                    <section id="metodologia-desarrollo">
+                        <h3>2.3.3. Metodología de Desarrollo</h3>
+
+                        <h4>2.3.3.1. Metodología en V</h4>
+                        <p>Para el desarrollo de este proyecto, la Metodología en V al tratarse de un sistema web que va a controlar el día a día de un negocio real, esta metodología es una evolución del modelo clásico en cascada, pero con una gran ventaja que la hace única.</p>
+                        <p>Esto significa que cada nivel de diseño que se arma tiene una prueba asignada. Así, no avanzamos a ciegas, validamos el software paso a paso y nos aseguramos de que el sistema sea robusto, estable y seguro antes de que toque el entorno real del salón de belleza.</p>
+                        <div class="figure-box">
+                            <p><strong>FIGURA 1:</strong> Metodología en V - Fases de desarrollo</p>
+                            <p class="figure-caption">Nota: Adoptando fases de la metodología en V. El gráfico representa de manera didáctica el flujo de correspondencia biunívoca entre el diseño del sistema y su respectivo plan de pruebas unitarias, de componentes, de sistema y de aceptación, aplicados estrictamente para mitigar fallos lógicos en la plataforma comercial desarrollada.</p>
+                        </div>
+
+                        <h4>2.3.3.2. Metodología SCRUM</h4>
+                        <p>El diseño e implementación del sistema web se conducirá bajo el marco de trabajo ágil Scrum. La elección de esta metodología se justifica por la naturaleza dinámica del negocio de los salones de belleza y la necesidad de desarrollar una plataforma adaptable. A diferencia de los modelos tradicionales y rígidos, Scrum permite fragmentar un sistema complejo en ciclos cortos de desarrollo orientados a entregar software completamente funcional e incremental en periodos reducidos de tiempo.</p>
+                        <p>Para este proyecto, esto se traduce en la capacidad de construir, validar y refinar de forma independiente los módulos de la Agenda Inteligente, el Punto de Venta (POS) y la gestión de Clientes VIP (CRM), mitigando riesgos técnicos y asegurando que el producto final se alinee perfectamente con las necesidades operativas reales del cliente (Cohn, 2010).</p>
+
+                        <h4>2.3.3.3. Roles</h4>
+                        
+                        <h5>2.3.3.3.1. Product Owner (Propietario del Producto)</h5>
+                        <p>Este rol es representado de forma compartida por el dueño/administrador del salón de belleza (quien provee las reglas del negocio, las necesidades comerciales y valida el software) y el estudiante investigador, quien traduce esas necesidades en requisitos técnicos. Su función principal es priorizar las características más valiosas para el negocio.</p>
+
+                        <h5>2.3.3.3.2. Scrum Master</h5>
+                        <p>Es el encargado de asegurar que se respeten los tiempos del marco de trabajo, eliminar cualquier impedimento técnico (como problemas de configuración del servidor en PHP o fallos de librerías en JavaScript) y mantener el enfoque durante el desarrollo.</p>
+
+                        <h4>2.3.3.4. Artefactos de Scrum</h4>
+                        
+                        <h5>2.3.3.4.1. Product Backlog (Pila del Producto)</h5>
+                        <p>Es la lista maestra que contiene absolutamente todas las necesidades, características y funciones que tendrá el sistema web, redactadas en forma de Historias de Usuario. Incluye desde el inicio de sesión por roles hasta los reportes financieros del POS y las alertas del CRM.</p>
+
+                        <h5>2.3.3.4.2. Sprint Backlog (Pila del Sprint)</h5>
+                        <p>Es el subconjunto de tareas seleccionadas del Product Backlog que el desarrollador se compromete a programar y probar durante un ciclo de trabajo específico. Por ejemplo, en el Sprint de la Agenda, las tareas serán: diseñar el calendario, programar la validación asíncrona de horas y conectar la cita a la base de datos.</p>
+                    </section>
+
+                    <!-- 2.3.4 Herramientas -->
+                    <section id="herramientas">
+                        <h3>2.3.4. Herramientas para el Desarrollo de Software</h3>
+
+                        <h4>2.3.4.1. Entorno de Desarrollo Integrado (IDE)</h4>
+                        
+                        <h5>2.3.4.1.1. Visual Studio Code (VS Code)</h5>
+                        <p>Visual Studio Code es un editor de código fuente ligero pero potente que se ejecuta en Windows, macOS y Linux. Viene con soporte integrado para JavaScript, TypeScript y Node.js, y tiene un ecosistema de extensiones para otros lenguajes (como PHP) y tiempo de ejecución.</p>
+
+                        <h4>2.3.4.2. Tecnologías y Lenguajes de Programación</h4>
+                        
+                        <h5>2.3.4.2.1. PHP</h5>
+                        <p>Lenguaje de programación del lado del servidor (Backend) encargado de procesar toda la lógica del negocio, validar la seguridad de los accesos por roles, procesar las matemáticas de las comisiones del POS y comunicarse con la base de datos de manera segura contra inyecciones SQL.</p>
+
+                        <h5>2.3.4.2.2. JavaScript (JS)</h5>
+                        <p>Lenguaje del lado del cliente (Frontend) indispensable para dar dinamismo a la plataforma. Permite que la Agenda Inteligente actualice los horarios en tiempo real y que el Punto de Venta procese cobros mediante peticiones asíncronas (AJAX / Fetch API) en formato JSON, evitando que el usuario tenga que recargar la página web constantemente.</p>
+
+                        <h5>2.3.4.2.3. HTML5 y CSS3 (Bootstrap)</h5>
+                        <p>Tecnologías de maquetación y diseño visual. El framework Bootstrap se seleccionó para garantizar el diseño responsivo (Adaptable), logrando que la interfaz del salón de belleza sea cómoda de usar tanto en la pantalla de una computadora en recepción como en la tableta o celular de un estilista.</p>
+                    </section>
+
+                    <!-- 2.3.5 Seguridad -->
+                    <section id="seguridad">
+                        <h3>2.3.5. Seguridad</h3>
+
+                        <h4>2.3.5.1. ISO/IEC 27001</h4>
+                        <p>Para garantizar la confidencialidad, integridad y disponibilidad de los datos administrados por la plataforma web, el diseño del sistema se ha alineado con las buenas prácticas y controles establecidos en la norma internacional ISO/IEC 27001. Al tratarse de un software transaccional que maneja información comercial sensible (flujo de caja del POS), agendas operativas y datos personales de los clientes, la adopción de este estándar asegura que los activos digitales del salón estén protegidos contra accesos no autorizados, alteraciones maliciosas e indisponibilidad del servicio.</p>
+
+                        <h5>2.3.5.1.1. Los Tres Pilares de la Seguridad de la Información</h5>
+                        <p>El sistema web protege sus activos digitales basándose en la tríada fundamental de la seguridad de la información, ampliamente reconocida en el ámbito de la ingeniería de software (Stallings, 2018):</p>
+                        <ul>
+                            <li><strong>Confidencialidad:</strong> Garantiza que solo el personal debidamente autorizado tenga acceso a la información. En la plataforma, los estilistas no pueden visualizar los reportes de ganancias totales del salón ni los costos de inventario; dicha información está restringida exclusivamente para el perfil de Administrador.</li>
+                            <li><strong>Integridad:</strong> Asegura que los datos no sean modificados de forma accidental o maliciosa. Cada venta procesada en el POS o cita agendada se registra con mecanismos de validación en el backend (PHP) para evitar alteraciones en los montos de dinero o la sobreescritura de horarios.</li>
+                            <li><strong>Disponibilidad:</strong> El sistema web está diseñado bajo una arquitectura ligera y optimizada, asegurando que la base de datos y la interfaz estén operativas y accesibles para la recepción y los estilistas el 100% del tiempo de trabajo del salón de belleza.</li>
+                        </ul>
+
+                        <h4>2.3.5.2. ISO/IEC 27002</h4>
+                        <p>La norma ISO 27001 establece los requisitos marco para la gestión de la seguridad, la norma ISO/IEC 27002 funciona como el código de buenas prácticas que proporciona las directrices detalladas para la implementación real de los controles de seguridad. Para el desarrollo de este sistema web, se adoptaron las recomendaciones técnicas de este estándar internacional con el fin de seleccionar y estructurar las salvaguardas específicas que protegen el código fuente, la base de datos y la interacción del usuario en los módulos de Agenda, POS y CRM VIP (Calder, 2022).</p>
+
+                        <h5>2.3.5.2.1. Controles Tecnológicos</h5>
+                        <ul>
+                            <li><strong>Autenticación Segura y Manejo de Sesiones (Control 8.5):</strong> El sistema web destruye automáticamente la sesión del usuario (sea administrador, recepcionista o estilista) tras un periodo de inactividad de 20 minutos en el navegador del salón. Esto evita que un cliente o persona no autorizada manipule el POS o altere la agenda si la computadora de recepción se queda desatendida.</li>
+                            <li><strong>Ingeniería de Software Segura (Control 8.25 - Desarrollo Seguro):</strong> Se aplicaron principios de codificación segura en el backend (PHP) y frontend (JavaScript). El código evita el uso de funciones heredadas o vulnerables y centraliza las peticiones de datos mediante un archivo de configuración protegido, impidiendo que usuarios comunes tengan visibilidad de las credenciales de la base de datos o de las rutas internas del servidor.</li>
+                        </ul>
+                    </section>
+
+                    <!-- 2.3.6 COCOMO I -->
+                    <section id="cocomo">
+                        <h3>2.3.6. COCOMO I</h3>
+                        <p>Para calcular el esfuerzo y el tiempo requerido para el desarrollo del sistema web, se aplicó el modelo matemático COCOMO I en su nivel básico. Este modelo empírico permite estimar el costo, esfuerzo y duración de un proyecto de software en función del tamaño del programa (medido en líneas de código o KLOC).</p>
+
+                        <h4>2.3.6.1. Cálculos Matemáticos del Modelo</h4>
+                        <p>El esfuerzo mide la cantidad de trabajo requerida para completar el proyecto, expresada en Personas-Mes (PM):</p>
+                        <div class="formula-box">
+                            <p><strong>E = 2.4 × (KLOC)^1.05</strong></p>
+                            <p>E = 2.4 × (10.0)^1.05</p>
+                            <p>E = 2.4 × 11.22 ≈ <strong>26.93 Personas-Mes</strong></p>
+                        </div>
+                        <p>El tiempo nominal que debería tomar el desarrollo del software expresado en meses cronológicos:</p>
+                        <div class="formula-box">
+                            <p><strong>D = 2.5 × (E)^0.38</strong></p>
+                            <p>D = 2.5 × (26.93)^0.38</p>
+                            <p>D = 2.5 × 3.50 ≈ <strong>8.75 Meses</strong></p>
+                        </div>
+                        <p>Determina la cantidad de desarrolladores de tiempo completo requeridos para optimizar el tiempo estimado:</p>
+                        <div class="formula-box">
+                            <p><strong>P = E / D</strong></p>
+                            <p>P = 26.93 / 8.75 ≈ 3.08 ≈ <strong>3 Personas</strong></p>
+                        </div>
+                    </section>
+
+                    <!-- 2.3.7 COCOMO II -->
+                    <section id="cocomo-ii">
+                        <h3>2.3.7. COCOMO II</h3>
+                        <p>Para contrastar y actualizar las métricas obtenidas en los modelos tradicionales, se aplicó el modelo COCOMO II en su submodelo de Diseño Temprano (Early Design). Este modelo matemático moderno se adapta con mayor precisión al desarrollo de aplicaciones web actuales, ya que sustituye los modos rígidos de COCOMO I por un exponente variable basado en cinco factores de escala y siete multiplicadores de esfuerzo que evalúan la complejidad real del entorno de desarrollo (Boehm, 2000).</p>
+                        
+                        <p>Las ecuaciones fundamentales que rigen el modelo COCOMO II son (Pressman, 2020):</p>
+                        <div class="formula-box">
+                            <p><strong>E = A × (KLOC)^E × ∑ EM_i</strong></p>
+                            <p><strong>E = B + 0.01 × ∑ SF_j</strong></p>
+                            <p><strong>D = C × (E)^F</strong></p>
+                        </div>
+                        <p class="figure-caption">Donde A, B, C y F son constantes del modelo, EM son los multiplicadores de esfuerzo y SF son los factores de escala.</p>
+                    </section>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__inner">
+                <div class="footer__brand">
+                    <div class="logo">
+                        <img src="../assets/logo.svg" alt="BeautySystem Logo" class="logo__img" />
+                        <span class="logo__text">Beauty<span>System</span></span>
+                    </div>
+                    <p class="footer__description">Sistema Web de Gestión Operativa, Agenda Inteligente, POS y Clientes VIP para salones de belleza.</p>
+                </div>
+                <div class="footer__links">
+                    <h4>Enlaces</h4>
+                    <ul>
+                        <li><a href="../index.html#hero">Inicio</a></li>
+                        <li><a href="../index.html#features">Características</a></li>
+                        <li><a href="../index.html#modules">Módulos</a></li>
+                        <li><a href="../index.html#docs">Documentación</a></li>
+                    </ul>
+                </div>
+                <div class="footer__links">
+                    <h4>Capítulos</h4>
+                    <ul>
+                        <li><a href="capitulo1.html">Capítulo I</a></li>
+                        <li><a href="capitulo2.html">Capítulo II</a></li>
+                        <li><a href="capitulo3.html">Capítulo III</a></li>
+                        <li><a href="anexos.html">Anexos</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer__bottom">
+                <p>&copy; 2026 BeautySystem - Proyecto de Grado. Todos los derechos reservados.</p>
+                <p>El Alto - Bolivia</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+</body>
+</html>
